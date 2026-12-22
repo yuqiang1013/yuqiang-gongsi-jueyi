@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yuqiang-gongsi-jueyi.pages.dev/sitemap.xml
